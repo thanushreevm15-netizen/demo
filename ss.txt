@@ -1,0 +1,9 @@
+Summary of Your Case
+
+You committed everything ✔
+
+No uncommitted changes ❌
+
+So git stash had nothing to save
+
+Therefore git stash apply found nothing
