@@ -1,0 +1,11 @@
+git stash works only on:
+
+Modified files
+
+Staged files
+
+👉 It does NOT work if:
+
+Everything is already committed
+
+No changes exist
